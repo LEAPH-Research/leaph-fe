@@ -1,6 +1,22 @@
 {
     "news":[
-         {
+        {
+            "date": "19 November 2026",
+            "description": "Kelvin presented at the Annual American Society of Tropical Medicine and Hygiene about the relationship between climate change and dengue-related mortality in Brazil. Great work Kelvin! ",
+            "image": "Kelvin_TropMed.png"
+        }, 
+        {
+            "date": "16 November 2026",
+            "description": "Yuki published an article in the International Journal of Biometeorology about the impact of heat alerts on mortality and emergency ambulance dispatches in Japan. Congratulations Yuki! ",
+            "url": "https://link.springer.com/article/10.1007/s00484-026-03364-5",
+            "image": "Yuki_article.png"
+        }, 
+        {
+            "date": "26 October 2026",
+            "description": "Aline published an article in the Urban Climate journal about heat index and reported crime incidence in the Baltimore-DC area. Congratulations Aline!",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13694128/"
+        }, 
+        {
             "date": "2 September 2026",
             "description": "Greta gave a talk about environmental conditions of urban parks across socioeconomic gradients at the 2026 ISEE Conference! ",
             "image": "Greta_ISEE2026.jpg"
