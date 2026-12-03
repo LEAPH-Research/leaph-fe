@@ -1,6 +1,48 @@
 {
     "publications":[
         {
+            "title":"Impact of heat alerts on mortality and emergency ambulance dispatches in Japan",
+            "description":"We investigated the association between heat alerts on mortality and ambulance dispatches in Japan.",
+            "authors":"Kiyomoto Y, Oka K, Ng CFS, Phung VLH, Kim SE, Tobias A, Yuan L, He J, Honda Y, Hashizume M, Madaniyazi L",
+            "citation":"International Journal of Biometeorology 2026, 70, 309",
+            "link":"https://doi.org/10.1007/s00484-026-03364-5"
+        },
+        {
+            "title":"Heat Index and Reported Crime Incidence in Baltimore, MD and Washington, DC",
+            "description":"We investigated heat and crime incidence in the Baltimore-DC area.",
+            "authors":"Maybank A, Headrick G, Fong KC",
+            "citation":"Urban Climate 2026, 70, 103171",
+            "link":"https://doi.org/10.1016/j.uclim.2026.103171"
+        },
+        {
+            "title":"Disparities in fine particulate matter (PM2.5) monitoring capacity in eastern Canada",
+            "description":"We examined disparities in fine particulate matter (PM2.5) monitoring capacity across eastern Canada.",
+            "authors":"Siu TK, Del Favero-Campbell A, Rainham DG, Chang RY, Greene CS, Fong KC",
+            "citation":"Environmental Research, Health 2026, 4(3), 035013",
+            "link":"https://doi.org/10.1088/2752-5309/ae87c0"
+        },
+        {
+            "title":"Neighborhood privilege and environmental conditions in urban parks: an analysis across the 24 most populated urban areas in the United States",
+            "description":"We examined associations between neighborhood privilege and environmental conditions in urban parks the most populated urban areas in the United States.",
+            "authors":"Martin GK, Siu TK, Klein WP, Clark R, Fong KC",
+            "citation":"Environmental Research Letters 2026, 21(9), 094006",
+            "link":"https://doi.org/10.1088/1748-9326/ae5e93"
+        },
+        {
+            "title":"A health impact assessment of changes in NDVI on all-cause mortality across 1041 global cities",
+            "description": "We assessed the health impacts of changes in the Normalized Difference Vegetation Index (NDVI) on all-cause mortality across 1,041 cities worldwide.",
+            "authors": "Martin GK, Stowell JD, Kinney PL, Anenberg SC",
+            "citation": "Environmental Research Letters 2025, 20(11), 114004",
+            "link": "https://doi.org/10.1088/1748-9326/ae0954"
+        },
+         {
+            "title": "Metrics of Urbanicity and Rurality in US-Based Epidemiologic Studies of Ambient Temperature and Health: A Scoping Review",
+            "description": "We reviewed how urbanicity and rurality are measured in US-based epidemiologic studies examining associations between ambient temperature and health.",
+            "authors": "Johnson NP, Del Favero-Campbell A, Nori-Sarma A et al.",
+            "citation": "Current Environmental Health Reports 2025, 12, 30",
+            "link": "https://doi.org/10.1007/s40572-025-00494-7"
+        },
+        {
             "title":"Tropospheric NO2 Patterns in Eastern Canada Using the First Year of TEMPO Observations",
             "description":"We investigated NO2 concentrations in Eastern Canada.",
             "authors":"Siu TK, Goldberg DL, Kerr GH, Chen L, Nawaz MO, Chang RYW, Fong KC",
